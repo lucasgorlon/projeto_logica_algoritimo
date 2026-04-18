@@ -9,6 +9,7 @@ CRITERIOS = {
     "cap_caixa": 10,
 }
 
+
 pecas_cadastradas = []
 
 def validar_pecas(peso, cor, comprimento):
